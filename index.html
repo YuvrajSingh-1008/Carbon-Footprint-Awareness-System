@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carbon Footprint Awareness System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header id="topHeader">
+    <div class="brand">EcoTrack Carbon</div>
+    <button id="menuBtn" onclick="toggleMenu()">☰ Menu</button>
+    <nav>
+      <ul id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#calculator">Calculator</a></li>
+        <li><a href="#comparison">Compare</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#tips">Eco Tips</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="card">
+      <h1>Carbon Footprint Awareness System</h1>
+      <p>
+        A carbon footprint is the total greenhouse gas (mostly CO2) released by our daily
+        electricity use, travel, and food habits. Small daily changes help protect the environment.
+      </p>
+    </section>
+
+    <section id="calculator" class="card">
+      <h2>Monthly Carbon Footprint Calculator</h2>
+      <form id="calcForm" onsubmit="calculateFootprint(event)">
+        <label for="electricity">Electricity Used (kWh per month):</label>
+        <input type="number" id="electricity" placeholder="e.g., 120" step="any">
+
+        <label for="travel">Travel Distance (km per month):</label>
+        <input type="number" id="travel" placeholder="e.g., 250" step="any">
+
+        <label for="diet">Food / Diet Type:</label>
+        <select id="diet">
+          <option value="veg">Vegetarian</option>
+          <option value="nonveg">Non-Vegetarian</option>
+        </select>
+
+        <button type="submit" class="btn">Calculate Footprint</button>
+      </form>
+      <div id="resultBox"></div>
+    </section>
+
+    <section id="comparison" class="card">
+      <h2>Activity Impact Comparison</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Activity / Habit</th>
+            <th>Impact Level</th>
+            <th>Greener Alternative</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Leaving lights &amp; fans on</td>
+            <td>Medium–High</td>
+            <td>Switch to LEDs and turn off unused switches</td>
+          </tr>
+          <tr>
+            <td>Daily solo car/bike rides</td>
+            <td>High</td>
+            <td>Use metro, buses, walking, or cycling</td>
+          </tr>
+          <tr>
+            <td>Single-use plastic bottles</td>
+            <td>Medium</td>
+            <td>Carry a reusable steel or glass bottle</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="gallery" class="card">
+      <h2>Green Action Gallery</h2>
+      <div class="gallery-grid">
+        <figure class="gallery-item">
+          <img src="images/solar.jpg" alt="Solar panels generating clean energy">
+          <figcaption>Clean Solar Power</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="images/cycling.jpg" alt="Person cycling for low-carbon commute">
+          <figcaption>Low-Emission Commute</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="images/trees.jpg" alt="Green trees absorbing carbon dioxide">
+          <figcaption>Tree Plantation</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="tips" class="card">
+      <h2>Daily Sustainability Tips</h2>
+      <button type="button" class="btn" onclick="showEcoTips()">Show Daily Eco-Tips</button>
+      <ul id="tipsList"></ul>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact &amp; Feedback</h2>
+      <form id="contactForm" onsubmit="validateContact(event)">
+        <label for="userName">Your Name:</label>
+        <input type="text" id="userName" placeholder="Enter your name">
+
+        <label for="userEmail">Email Address:</label>
+        <input type="text" id="userEmail" placeholder="name@example.com">
+
+        <label for="userMsg">Message:</label>
+        <textarea id="userMsg" rows="4" placeholder="Share your feedback or question"></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Carbon Footprint Awareness System | PBL Web Design Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
